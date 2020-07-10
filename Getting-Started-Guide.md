@@ -49,8 +49,8 @@ Before you can enter any data, you must set up the personnel who will be using t
 <img src="https://raw.githubusercontent.com/cleeUC/DCASurveyor/master/docs/img/Administration.png" width="400">
 
 Follow the appropriate dialogs to define personnel and sites for the project.
-_**Note:** 
-Currently, DCA Surveyor will allow multiple sites to be defined within an instance. This is useful if you have a cluster of projects that will be sharing chain-of-custodies or reports. It is not currently best practice to store data from multiple unrelated sites within a single DCA Surveyor instance.  DCA Surveyor v1.5 does **not** currently support exporting site-specific chain-of-custodies or reports. Instead, create duplicate instances of the DCA Surveyor app and rename them for the appropriate site. Yes, this is an ugly workaround, but it will be fixed in time._
+
+_**Note:** Currently, DCA Surveyor will allow multiple sites to be defined within an instance. This is useful if you have a cluster of projects that will be sharing chain-of-custodies or reports. It is not currently best practice to store data from multiple unrelated sites within a single DCA Surveyor instance.  DCA Surveyor v1.5 does **not** currently support exporting site-specific chain-of-custodies or reports. Instead, create duplicate instances of the DCA Surveyor app and rename them for the appropriate site. Yes, this is an ugly workaround, but it will be fixed in time._
 
 <img src="https://raw.githubusercontent.com/cleeUC/DCASurveyor/master/docs/img/Createpersandsite.png" width="200">
 
