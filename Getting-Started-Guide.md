@@ -36,9 +36,10 @@ After the download is complete, it can be viewed under the _Downloads_ menu of m
 <img src="https://raw.githubusercontent.com/cleeUC/DCASurveyor/master/docs/img/Downloads.png" width="300">
 
 ## Opening DCA Surveyor in FileMaker Go
-Once it is downloaded, the DCA Surveyor package can be opened in FileMaker Go by a long press (press and hold) on the DCA Surveyor package to open the context menu. Then, select _Share_. (Note- this behavior is common to all files within the Files app. This is the main way that files are moved between apps in iOS.)
+Once it is downloaded, the DCA Surveyor package can be opened in FileMaker Go by a long press (press and hold) on the DCA Surveyor package to open the context menu. Then, select _Share_. Then, scroll through the list of available apps, and select _Copy to FileMaker Go_. (Note- this behavior is common to all files within the Files app. This is the main way that files are moved between apps in iOS.)
 
 <img src="https://raw.githubusercontent.com/cleeUC/DCASurveyor/master/docs/img/Share.png" width="200">
+<img src="https://raw.githubusercontent.com/cleeUC/DCASurveyor/master/docs/img/Copytofilemaker.png width="300">
 
 
 
