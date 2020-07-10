@@ -58,7 +58,8 @@ After setting up a site and the appropriate personnel, begin the data collection
 
 <img src="https://raw.githubusercontent.com/cleeUC/DCASurveyor/master/docs/img/readytouse.png" width="400">
 
-**That's it!***
+**That's it!**
+
 You're up and running!. I promise that this step will be easier for the next site now that the app is installed and you know what do do.
 
 
