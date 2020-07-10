@@ -39,7 +39,23 @@ After the download is complete, it can be viewed under the _Downloads_ menu of m
 Once it is downloaded, the DCA Surveyor package can be opened in FileMaker Go by a long press (press and hold) on the DCA Surveyor package to open the context menu. Then, select _Share_. Then, scroll through the list of available apps, and select _Copy to FileMaker Go_. (Note- this behavior is common to all files within the Files app. This is the main way that files are moved between apps in iOS.)
 
 <img src="https://raw.githubusercontent.com/cleeUC/DCASurveyor/master/docs/img/Share.png" width="200">
-<img src="https://raw.githubusercontent.com/cleeUC/DCASurveyor/master/docs/img/Copytofilemaker.png width="300">
+<img src="https://raw.githubusercontent.com/cleeUC/DCASurveyor/master/docs/img/Copytofilemaker.png" width="300">
+
+## Starting A New Unit
+At this point, the DCA Surveyor app will open in FileMaker. If this is your first time running this instance of DCA Surveyor, you may be greeted with a splash screen containing a disclaimer and release notes. Dismiss this dialog to begin.
+
+Before you can enter any data, you must set up the personnel who will be using the app, and define a new site. This can be done in the _Administration_ tab.
+
+<img src="https://raw.githubusercontent.com/cleeUC/DCASurveyor/master/docs/img/Administration.png" width="400">
+
+Follow the appropriate dialogs to define personnel and sites for the project.
+_**Note:** Currently, DCA Surveyor will allow multiple sites to be defined within an instance. This is useful if you have a cluster of projects that will be sharing chain-of-custodies or reports. It is not currently best practice to store data from multiple unrelated sites within a single DCA Surveyor instance. Instead, create duplicate instances of the DCA Surveyor app and rename them for the appropriate site. Yes, this is an ugly workaround, but it wil be fixed in time._
+
+<img src="https://raw.githubusercontent.com/cleeUC/DCASurveyor/master/docs/img/Createpersandsite.png" width="200">
+
+
+
+
 
 
 
