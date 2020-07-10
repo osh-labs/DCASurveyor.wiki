@@ -21,6 +21,10 @@ DCA Surveyor is always growing and changing through both major and minor updates
 * Photo collection for each asbestos sample
 * Photo collection for lead paint assays
 
+Some future features that are much harder to implement, but I would like to add:
+* Support for field sketching using the Apple Pencil and an iPad Pro. _This would be an expensive cost for the department._
+* Cloud-based hosting, allowing DCA Surveyor to support multiple distinct sites in one common database.
+
 Feel free to email me with a feature request.
 
 ## Can I run DCA Surveyor on a company-issued android phone? What about a surface?
