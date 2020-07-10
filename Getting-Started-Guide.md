@@ -24,5 +24,12 @@ Download the FileMaker Go 18 app:
 To download the latest release of DCA Surveyor, navigate to the _Releases_ page in mobile Safari on the iPad:
 [https://github.com/cleeUC/DCASurveyor/releases](https://github.com/cleeUC/DCASurveyor/releases)
 
+Select the most current release, and click on the appropriate _.fmp12_ package to download it.
+![](https://raw.githubusercontent.com/cleeUC/DCASurveyor/master/Docs/img/Releases.png)
+![](https://raw.githubusercontent.com/cleeUC/DCASurveyor/master/Docs/img/Download.png)
+
+After the download is complete, it can be viewed under the _Downloads_ menu of mobile Safari:
+![](https://raw.githubusercontent.com/cleeUC/DCASurveyor/master/Docs/img/Downloads.png)
+
 
 
