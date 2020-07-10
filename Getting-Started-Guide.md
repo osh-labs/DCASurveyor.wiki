@@ -19,7 +19,7 @@ FileMaker Go can be installed by searching the App Store fore FileMaker Go 18, o
 
 Download the FileMaker Go 18 app:
 
-<img src="https://raw.githubusercontent.com/cleeUC/DCASurveyor/master/Docs/img/Get%20FileMaker%20go.png" width="300">
+<img src="https://raw.githubusercontent.com/cleeUC/DCASurveyor/master/docs/img/Get%20FileMaker%20go.png" width="300">
 
 ## Downloading and Saving the DCA Surveyor Package
 To download the latest release of DCA Surveyor, navigate to the _Releases_ page in mobile Safari on the iPad:
@@ -27,13 +27,20 @@ To download the latest release of DCA Surveyor, navigate to the _Releases_ page 
 
 Select the most current release, and click on the appropriate _.fmp12_ package to download it.
 
-<img src="https://raw.githubusercontent.com/cleeUC/DCASurveyor/master/Docs/img/Releases.png" width="300">
+<img src="https://raw.githubusercontent.com/cleeUC/DCASurveyor/master/docs/img/Releases.png" width="300">
+<br>
+<img src="https://raw.githubusercontent.com/cleeUC/DCASurveyor/master/docs/img/Download.png" width="300">
 
-<img src="https://raw.githubusercontent.com/cleeUC/DCASurveyor/master/Docs/img/Download.png" width="300">
+After the download is complete, it can be viewed under the _Downloads_ menu of mobile Safari. Click on the magnifying glass icon to open the _Downloads_ folder in Files.
 
-After the download is complete, it can be viewed under the _Downloads_ menu of mobile Safari:
+<img src="https://raw.githubusercontent.com/cleeUC/DCASurveyor/master/docs/img/Downloads.png" width="300">
 
-<img src="https://raw.githubusercontent.com/cleeUC/DCASurveyor/master/Docs/img/Downloads.png" width="300">
+## Opening DCA Surveyor in FileMaker Go
+Once it is downloaded, the DCA Surveyor package can be opened in FileMaker Go by a long press (press and hold) on the DCA Surveyor package to open the context menu. Then, select _Share_. (Note- this behavior is common to all files within the Files app. This is the main way that files are moved between apps in iOS.)
+
+<img src="https://raw.githubusercontent.com/cleeUC/DCASurveyor/master/docs/img/Share.png" width="200">
+
+
 
 
 
