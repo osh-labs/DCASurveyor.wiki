@@ -17,6 +17,9 @@ DCA Surveyor, as part of the FileMaker ecosystem, must run inside either FileMak
 FileMaker Go can be installed by searching the App Store fore FileMaker Go 18, or by clicking the below link:
 [App Store Link](https://apps.apple.com/us/app/filemaker-go-18/id1438460792)
 
+Download the FileMaker Go 18 app:
+![](https://raw.githubusercontent.com/cleeUC/DCASurveyor/master/Docs/img/Get%20FileMaker%20go.png)
+
 ## Downloading and Saving the DCA Surveyor Package
 To download the latest release of DCA Surveyor, navigate to the _Releases_ page in mobile Safari on the iPad:
 [https://github.com/cleeUC/DCASurveyor/releases](https://github.com/cleeUC/DCASurveyor/releases)
