@@ -2,11 +2,11 @@
 
 This wiki contains the basic documentation for the DCA Surveyor application, which is a custom in-house tool designed for gathering environmental data in a multifamily housing environment by United Consulting personnel. 
 
-##Why use DCA Surveyor?
+## Why use DCA Surveyor?
 
 DCA Surveyor allows you to collect all notes, photos, sample records, and more, in to one digital place. This means that instead of hauling clipboards and notes between units, all you need is a single iPad running DCA Surveyor. This helps make jobs go faster, helps to reduce errors, and prevents critical documents from gettig lost or damaged.
 
-##What can I do in DCA Surveyor
+## What can I do in DCA Surveyor
 DCA Surveyor contains modules for:
 * Collecting basic site information, such as unit numbers and dimensions
 * Collecting hazardous material survey information
