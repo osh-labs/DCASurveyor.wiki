@@ -18,18 +18,22 @@ FileMaker Go can be installed by searching the App Store fore FileMaker Go 18, o
 [App Store Link](https://apps.apple.com/us/app/filemaker-go-18/id1438460792)
 
 Download the FileMaker Go 18 app:
-<img src="https://raw.githubusercontent.com/cleeUC/DCASurveyor/master/Docs/img/Get%20FileMaker%20go.png" width="100">
+
+<img src="https://raw.githubusercontent.com/cleeUC/DCASurveyor/master/Docs/img/Get%20FileMaker%20go.png" width="300">
 
 ## Downloading and Saving the DCA Surveyor Package
 To download the latest release of DCA Surveyor, navigate to the _Releases_ page in mobile Safari on the iPad:
 [https://github.com/cleeUC/DCASurveyor/releases](https://github.com/cleeUC/DCASurveyor/releases)
 
 Select the most current release, and click on the appropriate _.fmp12_ package to download it.
-![](https://raw.githubusercontent.com/cleeUC/DCASurveyor/master/Docs/img/Releases.png)
-![](https://raw.githubusercontent.com/cleeUC/DCASurveyor/master/Docs/img/Download.png)
+
+<img src="https://raw.githubusercontent.com/cleeUC/DCASurveyor/master/Docs/img/Releases.png" width="300">
+
+<img src="https://raw.githubusercontent.com/cleeUC/DCASurveyor/master/Docs/img/Download.png" width="300">
 
 After the download is complete, it can be viewed under the _Downloads_ menu of mobile Safari:
-![](https://raw.githubusercontent.com/cleeUC/DCASurveyor/master/Docs/img/Downloads.png)
+
+<img src="https://raw.githubusercontent.com/cleeUC/DCASurveyor/master/Docs/img/Downloads.png" width="300">
 
 
 
