@@ -1,0 +1,16 @@
+## Seriously, why should I use DCA Surveyor?
+
+It may not seem like it would be faster than the old way of just writing everything on paper, but after you use it a few times, you might change your mind. Here's some time-saving features of DCA Surveyor:
+
+#### Asbestos Sample Location Tagging
+With DCA Surveyor, all asbestos sample entries are tagged with the location, which includes the building and unit numbers. This makes generation of tables for the final report as easy as copying the data from DCA Surveyor and adding in the lab results. No re-typing, no manual data entry of scattered handwritten notes. You've basically done all the work in the field. Plus, with location data this granular, for many projects, you don't even need a figure!
+
+#### Photo Location Tagging
+All photos taken in DCA Surveyor are tagged with the unit and building number. Photo pages for reports can be auto-generated, saving time and effort. No more unknown photos that you have to figure out back in the office.
+
+#### Auto-Generated Asbestos Chain of Custody
+All the work you do entering asbestos samples in the field doesn't just help you with your report. A PDF Chain of Custody can be exported from DCA Surveyor, signed in an accompanying iPad app, and emailed directly to the lab. No paper required. This method has been approved by both AES and Pace.
+
+#### Radon Canister Barcode Scanning, Timestamps, and Auto-Generated Chain of Custody
+When deploying radon canisters with DCA Surveyor, all you have to do is scan the barcode, open the can, and walk away. DCA Surveyor does the rest, tagging the canister ID with the unit and building number, collecting location notes, and entering the start time. Pickup is just as easy, with a simple barcode scan and guidance tools that help you find the next can easily. When the survey is complete, DCA Surveyor generates a PDF chain of custody that includes the canister barcodes required by RTCA, and has been approved by their lab managers. All you have to do is print the chain, print a cover page, and ship.
+
