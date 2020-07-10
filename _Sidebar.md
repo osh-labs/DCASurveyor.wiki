@@ -3,3 +3,5 @@
 * [Getting Started Guide](https://github.com/cleeUC/DCASurveyor/wiki/Getting-Started-Guide)
 * Documentation
 * Technical Details
+
+Some of these documents are under construction or a work in process. Feel free to email me or call me with any questions related to DCA Surveyor.
