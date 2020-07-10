@@ -1,5 +1,5 @@
 * Home
 * FAQ
-* Getting Started Guide
+* [Getting Started Guide](https://github.com/cleeUC/DCASurveyor/wiki/Getting-Started-Guide)
 * Documentation
 * Technical Details
