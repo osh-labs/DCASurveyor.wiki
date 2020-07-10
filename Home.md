@@ -19,6 +19,14 @@ In the future, DCA Surveyor will contain modules for:
 * Collecting notes and chain-of-custody information for lead in drinking water sampling
 * Collecting notes for mold and property condition assessments
 
+## Getting Started with DCA Surveyor
+For help getting started, check out the links below:
+* FAQ
+* Getting Started Guide
+* Documentation
+* Technical Details
+
+
 
 
 
