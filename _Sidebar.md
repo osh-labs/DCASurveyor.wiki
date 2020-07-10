@@ -1,3 +1,4 @@
+* Home
 * FAQ
 * Getting Started Guide
 * Documentation
