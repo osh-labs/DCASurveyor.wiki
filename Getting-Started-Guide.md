@@ -18,7 +18,7 @@ FileMaker Go can be installed by searching the App Store fore FileMaker Go 18, o
 [App Store Link](https://apps.apple.com/us/app/filemaker-go-18/id1438460792)
 
 Download the FileMaker Go 18 app:
-![](https://raw.githubusercontent.com/cleeUC/DCASurveyor/master/Docs/img/Get%20FileMaker%20go.png)
+<img src="https://raw.githubusercontent.com/cleeUC/DCASurveyor/master/Docs/img/Get%20FileMaker%20go.png" width="100">
 
 ## Downloading and Saving the DCA Surveyor Package
 To download the latest release of DCA Surveyor, navigate to the _Releases_ page in mobile Safari on the iPad:
