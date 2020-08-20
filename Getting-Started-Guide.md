@@ -42,7 +42,7 @@ Once it is downloaded, the DCA Surveyor package can be opened in FileMaker Go by
 <img src="https://raw.githubusercontent.com/cleeUC/DCASurveyor/master/docs/img/Copytofilemaker.png" width="300">
 
 ## Starting A New Unit
-At this point, the DCA Surveyor app will open in FileMaker. If this is your first time running this instance of DCA Surveyor, you may be greeted with a splash screen containing a disclaimer and release notes. Dismiss this dialog to begin.
+At this point, the DCA Surveyor app will open in FileMaker. If this is your first time running this instance of DCA Surveyor, you may be greeted with a splash screen containing app information, a link to the help tab, and release notes. Dismiss this dialog to begin.
 
 Before you can enter any data, you must set up the personnel who will be using the app, and define a new site. This can be done in the _Administration_ tab.
 
@@ -50,7 +50,7 @@ Before you can enter any data, you must set up the personnel who will be using t
 
 Follow the appropriate dialogs to define personnel and sites for the project.
 
-_**Note:** Currently, DCA Surveyor will allow multiple sites to be defined within an instance. This is useful if you have a cluster of projects that will be sharing chain-of-custodies or reports. It is not currently best practice to store data from multiple unrelated sites within a single DCA Surveyor instance.  DCA Surveyor v1.5 does **not** currently support exporting site-specific chain-of-custodies or reports. Instead, create duplicate instances of the DCA Surveyor app and rename them for the appropriate site. Yes, this is an ugly workaround, but it will be fixed in time._
+_**Note:** DCA Surveyor does NOT support multiple sites within a single instance. Changing the name or attributes associated with the site will affect all records in the database. Additionally, a single employee must be selected as the "employee of record" for the entire site. The name and signature of this "employee of record" will be used on chain-of-custodies and will be contained in the output Excel files._
 
 <img src="https://raw.githubusercontent.com/cleeUC/DCASurveyor/master/docs/img/Createpersandsite.png" width="200">
 
