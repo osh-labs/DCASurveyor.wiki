@@ -13,6 +13,9 @@ DCA Surveyor, as part of the FileMaker ecosystem, must run inside either FileMak
 > * Requires a valid Apple ID to download FileMaker Go
 > * Requires cloud storage (iCloud, Dropbox, etc.) or an email account to export data and reports
 
+## iPad Basics
+Using DCA Surveyor involves using native iPad applications, such as _Safari, Mail, Files, and Dropbox_ to navigate the iPad file system, download the current version of DCA surveyor, and manage exported data. A good working knowledge of the basics of iPad OS is important to use DCA Surveyor quickly and efficiently. For guidance in learning and using iPad OS, please view the [iPad User Guide](https://support.apple.com/en-gb/guide/ipad/welcome/ipados) published by Apple.
+
 ## Installing FileMaker Go
 FileMaker Go can be installed by searching the App Store fore FileMaker Go 18, or by clicking the below link:
 [App Store Link](https://apps.apple.com/us/app/filemaker-go-18/id1438460792)
