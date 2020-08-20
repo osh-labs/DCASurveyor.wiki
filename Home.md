@@ -23,6 +23,7 @@ In the future, DCA Surveyor will contain modules for:
 For help getting started, check out the links below:
 * [FAQ](https://github.com/cleeUC/DCASurveyor/wiki/Frequently-Asked-Questions)
 * [Getting Started Guide](https://github.com/cleeUC/DCASurveyor/wiki/Getting-Started-Guide)
+* Tutorial Videos
 * Documentation
 * Technical Details
 
