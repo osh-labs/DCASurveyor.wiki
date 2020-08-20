@@ -1,6 +1,6 @@
 ## Seriously, why should I use DCA Surveyor?
 
-It may not seem like it would be faster than the old way of just writing everything on paper, but after you use it a few times, you might change your mind. Here's some time-saving features of DCA Surveyor:
+It may not seem like it would be faster than the old way of just writing everything on paper, but after you use it a few times, you might change your mind. Here are some time-saving features of DCA Surveyor:
 
 #### Asbestos Sample Location Tagging
 With DCA Surveyor, all asbestos sample entries are tagged with the location, which includes the building and unit numbers. This makes generation of tables for the final report as easy as copying the data from DCA Surveyor and adding in the lab results. No re-typing, no manual data entry of scattered handwritten notes. You've basically done all the work in the field. Plus, with location data this granular, for many projects, you don't even need a figure!
