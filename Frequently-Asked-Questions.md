@@ -9,10 +9,13 @@ With DCA Surveyor, all asbestos sample entries are tagged with the location, whi
 All photos taken in DCA Surveyor are tagged with the unit and building number. Photo pages for reports can be auto-generated, saving time and effort. No more unknown photos that you have to figure out back in the office.
 
 #### Auto-Generated Asbestos Chain of Custody
-All the work you do entering asbestos samples in the field doesn't just help you with your report. A PDF Chain of Custody can be exported from DCA Surveyor, signed in an accompanying iPad app, and emailed directly to the lab. No paper required. This method has been approved by both AES and Pace.
+All the work you do entering asbestos samples in the field doesn't just help you with your report. A signed and dated PDF Chain of Custody can be exported from DCA Surveyor and emailed directly to the lab. No paper required. This method has been approved by both AES and Pace.
 
 #### Radon Canister Barcode Scanning, Timestamps, and Auto-Generated Chain of Custody
 When deploying radon canisters with DCA Surveyor, all you have to do is scan the barcode, open the can, and walk away. DCA Surveyor does the rest, tagging the canister ID with the unit and building number, collecting location notes, and entering the start time. Pickup is just as easy, with a simple barcode scan and guidance tools that help you find the next can easily. When the survey is complete, DCA Surveyor generates a PDF chain of custody that includes the canister barcodes required by RTCA, and has been approved by their lab managers. All you have to do is print the chain, print a cover page, and ship.
+
+#### Export and Reporting Options
+As of v1.7, DCA Surveyor supports exporting of raw asbestos sample, lead paint assay, and radon sample data directly to Excel. These files can either be emailed or uploaded to cloud hosting for later use. In the future, DCA Surveyor will generate report-ready PDF tables and multi-page site reports.
 
 ## What features are currently under construction?
 DCA Surveyor is always growing and changing through both major and minor updates, so make sure that you download the most recent version from the _Releases_ page on a regular basis. Some upcoming features:
